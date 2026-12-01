@@ -1,0 +1,15 @@
+{
+  "name": "saramgeul",
+  "description": "사람글 — 사람이 쓴 것 같은 개발 블로그 글을 쓰는 Claude Code 플러그인",
+  "owner": {
+    "name": "NeatKYU"
+  },
+  "plugins": [
+    {
+      "name": "saramgeul",
+      "source": "./plugins/saramgeul",
+      "description": "개발 경험을 사람이 쓴 블로그 글처럼 정리하는 스킬 (blog-post)",
+      "version": "0.2.0"
+    }
+  ]
+}

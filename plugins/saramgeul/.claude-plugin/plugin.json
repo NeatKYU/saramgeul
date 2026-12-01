@@ -1,0 +1,19 @@
+{
+  "name": "saramgeul",
+  "version": "0.2.0",
+  "description": "사람글 — 개발하면서 겪은 일을 사람이 쓴 블로그 글처럼. 문제→원인→해결을 이어 쓰고, Excalidraw 설명 그림과 짤을 넣고, AI 티를 숫자로 검사한다",
+  "author": {
+    "name": "NeatKYU"
+  },
+  "keywords": [
+    "blog",
+    "writing",
+    "korean",
+    "obsidian",
+    "excalidraw",
+    "velog"
+  ],
+  "homepage": "https://github.com/NeatKYU/saramgeul",
+  "repository": "https://github.com/NeatKYU/saramgeul",
+  "license": "MIT"
+}
